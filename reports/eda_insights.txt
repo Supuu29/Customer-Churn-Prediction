@@ -1,0 +1,9 @@
+Total customers: 7043
+Churned customers: 1869
+Churn rate: 26.54%
+Non-churned customers: 5174
+TotalCharges contains 11 blank values.
+Customer tenure, monthly charges and contract type were analysed.
+Payment method and internet service were compared with churn.
+Senior citizen churn behavior was analysed.
+Numerical feature correlation was visualized.

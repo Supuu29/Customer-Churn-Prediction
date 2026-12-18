@@ -1,0 +1,33 @@
+
+CUSTOMER CHURN - BUSINESS INSIGHTS
+
+1. Contract:
+Month-to-month customers have 42.71% churn.
+
+2. Internet Service:
+Fiber optic customers have 41.89% churn.
+
+3. Payment Method:
+Electronic check customers have 45.29% churn.
+
+4. Senior Citizens:
+Senior citizens have 41.68% churn.
+
+5. Online Security:
+Customers without online security have 41.77% churn.
+
+6. Tech Support:
+Customers without tech support have 41.64% churn.
+
+7. Paperless Billing:
+Paperless billing customers have 33.57% churn.
+
+8. Tenure:
+Customers with 0-12 months tenure have 47.68% churn.
+
+BUSINESS RECOMMENDATIONS:
+- Improve new customer onboarding.
+- Provide better technical support.
+- Encourage long-term contracts.
+- Offer personalized retention programs.
+- Investigate high churn among electronic check users.
