@@ -8,3 +8,4 @@ ipykernel
 tensorflow
 flask
 joblib
+gunicorn
